@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd97d" />
+      <stop offset="100%" stop-color="#3d99d1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad2)" />
+  <circle cx="350" cy="420" r="200" fill="#ffffff" opacity="0.1" />
+  <g fill="#fff" opacity="0.95">
+    <path d="M620 320 L620 260 L770 320 L620 380 Z" />
+    <path d="M750 330 A160 160 0 0 1 630 460" stroke="#fff" stroke-width="28" fill="none" stroke-linecap="round" />
+    <path d="M640 445 L680 495 L710 470" stroke="#fff" stroke-width="28" fill="none" stroke-linecap="round" />
+    <path d="M360 170 L300 250 H420 Z" />
+    <path d="M330 230 A60 60 0 0 1 390 230 A60 60 0 0 1 330 230 Z" />
+    <path d="M650 590 L580 720 H720 Z" />
+    <path d="M740 520 L840 520 A60 60 0 0 1 900 580 L900 650 A40 40 0 0 1 860 690 H770" />
+  </g>
+  <path d="M400 240 L290 240 L360 150" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" />
+  <path d="M430 170 L320 170" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" />
+  <text x="50%" y="86%" text-anchor="middle" fill="#ffffff" font-size="64" font-family="Segoe UI, sans-serif" font-weight="700">Recicla hoy</text>
+</svg>

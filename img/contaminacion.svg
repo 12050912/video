@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ba8f5" />
+      <stop offset="100%" stop-color="#6ec78e" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad4)" />
+  <path d="M0 600 Q200 520 400 600 T1200 600 L1200 800 L0 800 Z" fill="#3c7ea1" opacity="0.5" />
+  <g fill="#fff" opacity="0.95">
+    <rect x="240" y="360" width="160" height="280" rx="24" />
+    <rect x="440" y="420" width="140" height="220" rx="20" />
+    <rect x="620" y="320" width="180" height="320" rx="24" />
+    <path d="M310 360 C290 300 300 240 360 220 C420 200 460 260 450 320 L440 420" fill="#eaf4ff" opacity="0.6" />
+    <path d="M520 420 C500 360 510 300 560 280 C610 260 650 320 640 380 L630 460" fill="#eaf4ff" opacity="0.6" />
+    <path d="M740 320 C720 260 730 200 780 180 C830 160 870 220 860 280 L850 380" fill="#eaf4ff" opacity="0.6" />
+  </g>
+  <g fill="#fff" opacity="0.95">
+    <path d="M920 240 C920 210 940 190 970 190 C1000 190 1020 210 1020 240 C1020 270 1000 290 970 290 C940 290 920 270 920 240 Z" />
+    <path d="M930 250 L930 350 C930 370 940 380 960 380 H980 C1000 380 1010 370 1010 350 L1010 290 C1030 280 1040 260 1040 240 C1040 200 1000 180 970 180 C940 180 930 210 930 240 Z" fill="#fff" opacity="0.5" />
+  </g>
+  <text x="50%" y="86%" text-anchor="middle" fill="#ffffff" font-size="64" font-family="Segoe UI, sans-serif" font-weight="700">Contaminación</text>
+</svg>

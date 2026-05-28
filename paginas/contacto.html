@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | EcoMundo</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor header-grid">
+      <a class="logo" href="../index.html">EcoMundo</a>
+      <button class="boton-menu" id="boton-menu" aria-label="Abrir menú">☰</button>
+      <nav class="navegacion" id="navegacion">
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <a href="reciclaje.html" class="nav-link">Reciclaje</a>
+        <a href="contaminacion.html" class="nav-link">Contaminación</a>
+        <a href="energias-renovables.html" class="nav-link">Energías</a>
+        <a href="contacto.html" class="nav-link nav-activa">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-subpagina">
+      <div class="hero-texto">
+        <p class="tagline">Únete a la comunidad verde</p>
+        <h1>Escríbenos y colabora</h1>
+        <p>Envía tus ideas, proyectos o preguntas. Juntos podemos mejorar la calidad ambiental de nuestra ciudad.</p>
+      </div>
+      <div class="hero-imagen hero-contacto" aria-hidden="true"></div>
+    </section>
+
+    <section class="seccion contenido contacto-grid">
+      <div class="texto-llamativo animate-fade">
+        <h2>Contáctanos</h2>
+        <p>Queremos saber cómo ayudas al planeta y qué iniciativas te gustaría ver en tu comunidad.</p>
+      </div>
+      <form class="formulario animate-fade delay-1" id="form-contacto">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos tu idea..." required></textarea>
+
+        <button class="boton primario" type="submit">Enviar mensaje</button>
+        <p class="form-estado" id="estado-formulario"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>EcoMundo © 2026 | Estamos aquí para ayudarte</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

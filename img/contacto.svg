@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5cc5e2" />
+      <stop offset="100%" stop-color="#74c177" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad5)" />
+  <path d="M0 630 Q180 560 360 620 T840 620 T1200 560 L1200 800 L0 800 Z" fill="#e7fbf3" opacity="0.65" />
+  <g fill="#fff" opacity="0.95">
+    <path d="M260 340 C260 290 300 250 350 250 H510 C560 250 600 290 600 340 V520 C600 570 560 610 510 610 H350 C300 610 260 570 260 520 Z" />
+    <path d="M440 340 L500 260" stroke="#74c177" stroke-width="28" stroke-linecap="round" />
+    <path d="M540 420 C540 390 570 360 600 360 C630 360 660 390 660 420 C660 450 630 480 600 520 C570 480 540 450 540 420 Z" fill="#74c177" opacity="0.8" />
+    <path d="M760 360 C760 340 780 320 800 320 H920 C940 320 960 340 960 360 V520 C960 540 940 560 920 560 H800 C780 560 760 540 760 520 Z" />
+    <path d="M760 380 L860 280" stroke="#74c177" stroke-width="24" stroke-linecap="round" />
+    <path d="M840 280 L900 340" stroke="#74c177" stroke-width="24" stroke-linecap="round" />
+  </g>
+  <path d="M300 430 C340 360 430 320 500 420 C540 470 600 510 680 420" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" opacity="0.9" />
+  <text x="50%" y="86%" text-anchor="middle" fill="#ffffff" font-size="64" font-family="Segoe UI, sans-serif" font-weight="700">Contacto verde</text>
+</svg>

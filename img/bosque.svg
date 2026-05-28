@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9be2a5" />
+      <stop offset="100%" stop-color="#3ea6d3" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad1)" />
+  <path d="M0 600 Q180 520 360 600 T720 600 T1080 600 L1200 800 L0 800 Z" fill="#72b86d" />
+  <circle cx="940" cy="160" r="90" fill="#fff" opacity="0.9" />
+  <g fill="#fff" opacity="0.95">
+    <path d="M240 520 L180 420 Q190 380 240 360 Q280 320 320 360 Q370 380 360 420 Z" />
+    <path d="M200 520 L260 520 L250 650 L210 650 Z" fill="#4f8a4f" />
+    <path d="M460 520 L410 420 Q420 380 460 360 Q500 320 540 360 Q590 380 580 420 Z" />
+    <path d="M440 520 L500 520 L490 650 L450 650 Z" fill="#4f8a4f" />
+    <path d="M720 520 L660 420 Q670 380 720 360 Q760 320 800 360 Q850 380 840 420 Z" />
+    <path d="M700 520 L760 520 L750 650 L710 650 Z" fill="#4f8a4f" />
+    <path d="M980 520 L920 420 Q930 380 980 360 Q1020 320 1060 360 Q1110 380 1100 420 Z" />
+    <path d="M960 520 L1020 520 L1010 650 L970 650 Z" fill="#4f8a4f" />
+  </g>
+  <text x="50%" y="86%" text-anchor="middle" fill="#ffffff" font-size="64" font-family="Segoe UI, sans-serif" font-weight="700">Bosque verde</text>
+</svg>
